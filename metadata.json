@@ -1,0 +1,6 @@
+{
+  "name": "Maria & Hilarius Wedding Invitation",
+  "description": "Elegant digital wedding invitation for Maria & Hilarius featuring responsive layouts, romantic pre-wedding song, guestbook, live RSVP, and dynamic digital gift envelope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
